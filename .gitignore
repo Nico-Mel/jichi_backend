@@ -1,0 +1,14 @@
+venv/
+
+.env
+
+
+/*.txt
+/*.md
+!README.md
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
